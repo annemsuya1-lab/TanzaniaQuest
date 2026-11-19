@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1B4332"
+    tools:context=".DestinationDetailActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EXPLORE TANZANIA"
+                android:textColor="#FF9800"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.15"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/destinationName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Destination Name"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:id="@+id/destinationLocation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Location"
+                android:textSize="15sp"
+                android:textColor="#1B4332"
+                android:background="#F5E6C8"
+                android:padding="12dp"
+                android:layout_marginTop="12dp"/>
+
+            <ImageView
+                android:id="@+id/destinationImage"
+                android:layout_width="match_parent"
+                android:layout_height="240dp"
+                android:src="@android:drawable/ic_menu_gallery"
+                android:scaleType="centerCrop"
+                android:contentDescription="Destination image"
+                android:background="#FFFFFF"
+                android:layout_marginTop="24dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ABOUT THIS DESTINATION"
+                android:textColor="#FF9800"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/destinationDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Destination description will appear here."
+                android:textSize="16sp"
+                android:textColor="#1B4332"
+                android:lineSpacingExtra="6dp"
+                android:padding="18dp"
+                android:background="#F5E6C8"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="DID YOU KNOW?"
+                android:textColor="#FF9800"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/destinationFacts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Interesting facts will appear here."
+                android:textSize="16sp"
+                android:textColor="#1B4332"
+                android:lineSpacingExtra="6dp"
+                android:padding="18dp"
+                android:background="#F5E6C8"/>
+
+            <Button
+                android:id="@+id/collectStampButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="COLLECT MY STAMP"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:backgroundTint="#FF9800"
+                android:padding="14dp"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="30dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

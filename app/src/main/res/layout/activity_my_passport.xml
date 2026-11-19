@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1B4332"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/my_travel_passport"
+            android:textColor="#FF9800"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/united_republic_of_tanzania"
+            android:textColor="#FFF8E7"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tanzaniaquest"
+            android:textColor="#FF9800"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="28dp"
+            android:layout_marginTop="24dp"
+            android:background="#FFF8E7"/>
+
+        <TextView
+            android:id="@+id/passportCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/_0_5_destinations_explored"
+            android:textColor="#FFF8E7"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="30dp"/>
+
+        <ProgressBar
+            android:id="@+id/passportProgress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="16dp"
+            android:max="5"
+            android:progress="0"
+            android:progressTint="#FF9800"
+            android:progressBackgroundTint="#FFF8E7"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/my_collected_stamps"
+            android:textColor="#FF9800"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Destination stamp cards -->
+
+        <TextView
+            android:id="@+id/kilimanjaroStamp"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/mount_kilimanjaro_not_collected"
+            android:textColor="#1B4332"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:minHeight="75dp"
+            android:background="@drawable/circular_stamp"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/zanzibarStamp"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/zanzibar_not_collected"
+            android:textColor="#1B4332"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:minHeight="75dp"
+            android:background="@drawable/circular_stamp"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/serengetiStamp"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/serengeti_not_collected"
+            android:textColor="#1B4332"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:minHeight="75dp"
+            android:background="@drawable/circular_stamp"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/ngorongoroStamp"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/ngorongoro_crater_not_collected"
+            android:textColor="#1B4332"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:minHeight="75dp"
+            android:background="@drawable/circular_stamp"
+            android:padding="18dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/lakeManyaraStamp"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/lake_manyara_not_collected"
+            android:textColor="#1B4332"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:minHeight="75dp"
+            android:background="@drawable/circular_stamp"
+            android:padding="18dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Achievements Section -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/achievements_amp_rewards"
+            android:textColor="#FF9800"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/firstExplorer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/first_explorer_ncollect_your_first_stamp"
+            android:textColor="#777777"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="18dp"
+            android:background="#FFF8E7"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/adventureSeeker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/adventure_seeker_ncollect_3_destination_stamps"
+            android:textColor="#777777"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="18dp"
+            android:background="#FFF8E7"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tanzaniaExplorer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tanzania_explorer_ncollect_all_5_destination_stamps"
+            android:textColor="#777777"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="18dp"
+            android:background="#FFF8E7"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

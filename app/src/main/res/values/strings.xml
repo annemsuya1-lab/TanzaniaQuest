@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">TanzaniaQuest</string>
+    <string name="welcome_to_tanzaniaquest">Welcome to TanzaniaQuest!</string>
+    <string name="your_digital_passport_to_explore_tanzania">Your digital passport to explore Tanzania</string>
+    <string name="explore_destinations">Explore Destinations</string>
+    <string name="explore_tanzania">Explore Tanzania</string>
+    <string name="choose_a_destination_to_begin_your_adventure">Choose a destination to begin your adventure</string>
+    <string name="mount_kilimanjaro">Mount Kilimanjaro</string>
+    <string name="zanzibar">Zanzibar</string>
+    <string name="serengeti_national_park">Serengeti National Park</string>
+    <string name="ngorongoro_crater">Ngorongoro Crater</string>
+    <string name="lake_manyara_national_park">Lake Manyara National Park</string>
+    <string name="destination_name">Destination Name</string>
+    <string name="mount_kilimanjaro_not_collected">MOUNT KILIMANJARO | NOT COLLECTED</string>
+    <string name="zanzibar_not_collected">ZANZIBAR | NOT COLLECTED</string>
+    <string name="serengeti_not_collected">SERENGETI | NOT COLLECTED</string>
+    <string name="ngorongoro_crater_not_collected">NGORONGORO CRATER | NOT COLLECTED</string>
+    <string name="lake_manyara_not_collected">LAKE MANYARA | NOT COLLECTED</string>
+    <string name="my_collected_stamps">MY COLLECTED STAMPS</string>
+    <string name="united_republic_of_tanzania">UNITED REPUBLIC OF TANZANIA</string>
+    <string name="tanzaniaquest">✦ TANZANIAQUEST ✦</string>
+    <string name="_0_5_destinations_explored">0 / 5 DESTINATIONS EXPLORED</string>
+    <string name="my_travel_passport">MY TRAVEL PASSPORT</string>
+    <string name="achievements_amp_rewards"><![CDATA[ACHIEVEMENTS & REWARDS]]></string>
+    <string name="first_explorer_ncollect_your_first_stamp">🌱 FIRST EXPLORER\nCollect your first stamp</string>
+    <string name="adventure_seeker_ncollect_3_destination_stamps">🧭 ADVENTURE SEEKER\nCollect 3 destination stamps</string>
+    <string name="tanzania_explorer_ncollect_all_5_destination_stamps">🏆 TANZANIA EXPLORER\nCollect all 5 destination stamps</string>
+</resources>
